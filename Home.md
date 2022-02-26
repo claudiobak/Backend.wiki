@@ -31,10 +31,8 @@ Wanneer ik als bedrijf op zoek ga naar studenten die stage willen lopen,
 wil ik met hen een gesprek aan kunnen gaan,
 Zodat het contact makkelijk en duidelijk blijft.
 
-Feature die ik ga maken: ik ga de matching feature maken. De reden dat ik voor de matching feature heb gekozen is 
-omdat het mij redelijk gecompliceerd lijkt en ik graag de uitdaging hiermee aan wil gaan.
-De feature houd in dat als student stagebedrijven te zien krijgt die voldoen aan jouw voorkeuren, hetzelfde geld voor de 
-bedrijven. Vervolgens als beide partijen elkaar liken onstaat er een match.
+Feature die ik ga maken: ik ga de inlog feature maken. De reden dat ik voor de inlog feature heb gekozen is 
+omdat dit een veelvoorkomende feature is, en je het op bijna elke app gebruikt. Dus het lijkt mij heel nuttig om de kennis op te doen van hoe dit werkt en de skills om het uit te bouwen.
 
 ## Requirementlist:
 * Must-have: Chat functie
