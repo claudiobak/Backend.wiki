@@ -42,6 +42,11 @@ omdat dit een veelvoorkomende feature is, en je het op bijna elke app gebruikt. 
 * should-have: lengte stage-termijn
 * could-have: Face-time feature
 
+* Must-have: Input voor gebruiker om inloggegevens te registreren
+* Must-have: validation voor login/sign up forms
+* Must-have: swipe functie
+
+
 ## Schermontwerpen:
 ![start screen internow app](https://github.com/claudiobak/Backend/blob/main/images/startscreen.png)
 ![login screen internow app](https://github.com/claudiobak/Backend/blob/main/images/loginscreen.png)
