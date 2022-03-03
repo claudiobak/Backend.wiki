@@ -43,5 +43,8 @@ omdat dit een veelvoorkomende feature is, en je het op bijna elke app gebruikt. 
 * could-have: Face-time feature
 
 ## Schermontwerpen:
-
+![start screen internow app](https://github.com/claudiobak/Backend/blob/main/images/startscreen.png)
+![login screen internow app](https://github.com/claudiobak/Backend/blob/main/images/loginscreen.png)
+![sign up screen internow app](https://github.com/claudiobak/Backend/blob/main/images/signupscreen.png)
+![profile screen internow app](https://github.com/claudiobak/Backend/blob/main/images/profilescreen.png)
 
