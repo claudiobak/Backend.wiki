@@ -41,3 +41,7 @@ omdat dit een veelvoorkomende feature is, en je het op bijna elke app gebruikt. 
 * should-have: locatie instellen
 * should-have: lengte stage-termijn
 * could-have: Face-time feature
+
+## Schermontwerpen:
+
+
