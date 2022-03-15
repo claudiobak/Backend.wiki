@@ -3,7 +3,6 @@
 * [Job Stories & feature](https://github.com/claudiobak/backend/wiki/story)
 * [Requirements](https://github.com/claudiobak/backend/wiki/requirements)
 * [Interface](https://github.com/claudiobak/backend/wiki/interface)
-* [Build tools](https://github.com/claudiobak/backend/wiki/build)
 * [Design & Styling](https://github.com/claudiobak/backend/wiki/design)
 
 ## Configuration
@@ -12,6 +11,7 @@
 * [Command Line](https://github.com/claudiobak/backend/wiki/cli)
 * [Coding standards](https://github.com/claudiobak/backend/wiki/standards)
 * [Linters](https://github.com/claudiobak/backend/wiki/linters)
+* [Build tools](https://github.com/claudiobak/backend/wiki/build)
 * [Deployment](https://github.com/claudiobak/backend//wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/claudiobak/backend/wiki/templating)
