@@ -10,7 +10,7 @@
 * [Text Editor](https://github.com/claudiobak/backend/wiki/editor)
 * [Command Line](https://github.com/claudiobak/backend/wiki/cli)
 * [Coding standards](https://github.com/claudiobak/backend/wiki/standards)
-* [Linters](https://github.com/claudiobak/backend/linters)
+* [Linters](https://github.com/claudiobak/backend/wiki/linters)
 * [Deployment](https://github.com/claudiobak/backend//wiki/deployment)
 ## Server-side
 * [Templating engine](https://github.com/claudiobak/backend/wiki/templating)
