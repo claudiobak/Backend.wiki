@@ -3,6 +3,7 @@
 ## Themes
 
 Ik ben erg kieskeurig als het aankomt op het gebruiken van een theme voor mijn text-editor. Ik gebruik VScode als IDE, en er zijn dan ook heel veel verschillende theme's voor deze IDE. Ik gebruik momenteel de theme genaamd: "One Monokai" deze heeft namelijk wat modernere kleuren dan de originele thema die ik erg saai vond. 
+
 ![screenshot vscode](https://github.com/claudiobak/Backend/blob/main/images/vscodescreenshot.png)
 
 ### Formatters
