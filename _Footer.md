@@ -1,1 +1,1 @@
-Block tech || Wiki voor block tech || Claudio Bakker || Tech-1
+Block tech repo || Wiki voor block tech || Claudio Bakker || Tech-1
