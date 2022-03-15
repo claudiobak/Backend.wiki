@@ -1,6 +1,6 @@
 ## Concept
 * [Ideas & Concept](https://github.com/claudiobak/backend/wiki/concept)
-* [Job Stories](https://github.com/claudiobak/backend/wiki/story)
+* [Job Stories & feature](https://github.com/claudiobak/backend/wiki/story)
 * [Requirements](https://github.com/claudiobak/backend/wiki/requirements)
 * [Interface](https://github.com/claudiobak/backend/wiki/interface)
 * [Design & Styling](https://github.com/claudiobak/backend/wiki/design)
