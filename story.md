@@ -13,7 +13,8 @@ De job stories:
 
 ## Feature
 
-De Jobstory die ik ga gebruiken is Jobstory 1. Ik ga de inlog feature maken. De reden dat ik voor de inlog feature heb gekozen is omdat dit een veelvoorkomende feature is, en je het op bijna elke app gebruikt. Dus het lijkt mij heel nuttig om de kennis op te doen van hoe dit werkt en de skills om het uit te bouwen.
+De Jobstory die ik ga gebruiken is Jobstory 1. Ik ga de inlog feature maken. De reden dat ik voor de inlog feature heb gekozen is omdat dit een veelvoorkomende feature is, en je het op bijna elke app gebruikt. Dus het lijkt mij heel nuttig om de kennis op te doen van hoe dit werkt en de skills om het uit te bouwen. Daarnaast ga wil ik ook nog een profielpagina maken waar de user terecht komt nadat hij/zij ingelogd heeft. Hier kan de user zijn/haar gebruikersnaam of email wijzigen.
+
 
 
 
