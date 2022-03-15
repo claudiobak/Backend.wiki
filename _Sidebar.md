@@ -17,7 +17,7 @@
 * [Templating engine](https://github.com/claudiobak/backend/wiki/templating)
 * [Database structure](https://github.com/claudiobak/backend/wiki/database)
 ## Client-side
-* [JavaScript concepts](https://github.com/claudiobak/backend/wiki/javascript)
+* [JavaScript concepts & Progressive enhancement](https://github.com/claudiobak/backend/wiki/javascript)
 * [Component](https://github.com/claudiobak/backend/wiki/component)
 
 ## Meta 
