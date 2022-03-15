@@ -17,4 +17,7 @@ Ik heb uiteindelijk voor ESLint gekozen. Dit komt omdat ik de manier waarop de e
 
 Als formatter maak ik het meest gebruik van Beautify maar voor dit project heb ik ook Prettier geïnstalleerd. Met Prettier kun je namelijk ook andere talen formatten naast HTML en CSS, zoals Javascript en SCSS. 
 
+![image of Prettier and ESLint logo](https://github.com/claudiobak/Backend/blob/main/images/eslintandprettier.png)
+
+
 
