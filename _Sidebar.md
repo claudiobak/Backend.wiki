@@ -3,6 +3,7 @@
 * [Job Stories & feature](https://github.com/claudiobak/backend/wiki/story)
 * [Requirements](https://github.com/claudiobak/backend/wiki/requirements)
 * [Interface](https://github.com/claudiobak/backend/wiki/interface)
+* [Build tools](https://github.com/claudiobak/backend/wiki/build)
 * [Design & Styling](https://github.com/claudiobak/backend/wiki/design)
 
 ## Configuration
