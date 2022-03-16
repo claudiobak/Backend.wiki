@@ -4,7 +4,9 @@ Voor dit blok had ik nog nul ervaring met back-end development. Het was voor mij
 
 ## Project Tech
 Tijdens de Project Tech lessen heb ik eigenlijk vooral geleerd hoe ik doormiddel van Github mijn documentatie bij kan houden. Bijvoorbeeld met een readme, maar ook met de Wiki (wat ik overigens hiervoor nog nooit heb gebruikt) en de issues. Door dit consistent bij te houden blijft je werk overzichtelijk en dat werkt heel prettig. 
+
 Ook heb ik geleerd over Linters, wat erg handig kan zijn als je in een development team zit. Hiermee forceer je jezelf om op een bepaalde manier te coden waar je later weer baat bij hebt als je de code gaat mergen met code van teamgenoten.
+
 Naast dit allemaal heb ik ook geleerd dat je een applicatie die runt op Node.js niet zomaar bij elke hostingprovider kan deployen, maar dat je hier specifieke hostingproviders voor hebt zoals Digital Ocean of Heroku.
 
 ## Back-end
