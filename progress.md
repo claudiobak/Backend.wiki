@@ -18,6 +18,5 @@ Het lastigste van Back-end vondt ik toch wel het werken met de database. Ik had 
 
 ## Front-end
 
-Tijdens de lessen van Front-end hebben we gekeken naar client-side Javascript. Ik vond persoonlijk dit het leukste gedeelte omdat ik graag bezig ben met het schrijven van de Front-end van websites of applicaties. Hier zijn we wat dieper ingegaan op Javascript zoals wat voor waarden er zijn, hoe je dit kan intergreren met Progressive Enhancement etc.
-
+Tijdens de lessen van Front-end hebben we gekeken naar client-side Javascript. Ik vond persoonlijk dit het leukste gedeelte omdat ik graag bezig ben met het schrijven van de Front-end van websites of applicaties. We gingen wat dieper in op de stof dan tijdens het vak Front-end 1. Ik vond het erg interessant om te leren over het concept Progressive Enhancement en hoe je dit kan toepassen. Ik dacht namelijk dat elke browser Javascript nodig had om websites te kunnen laden maar ik heb nu geleerd dat er ook daadwerkelijk situaties zijn waarin mensen geen toegang hebben tot Javascript wat weer een leuke uitdaging vormt voor de developers.
 
