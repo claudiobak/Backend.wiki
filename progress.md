@@ -10,6 +10,10 @@ Ook heb ik geleerd over Linters, wat erg handig kan zijn als je in een developme
 Naast dit allemaal heb ik ook geleerd dat je een applicatie die runt op Node.js niet zomaar bij elke hostingprovider kan deployen, maar dat je hier specifieke hostingproviders voor hebt zoals Digital Ocean of Heroku.
 
 ## Back-end
-Tijdens de lessen van Back-end hebben we NPM behandeld. Ik had er voor Block-tech wel eens van gehoord maar nooit gebruikt. Nu weet ik dat het heel handig kan zijn om gemakkelijk dingen te installeren voor je project zoals bijvoorbeeld SASS/SCSS. We hebben ook behandeld hoe je een bestand moet opdelen en uit welke files het bestaat, denk hierbij aan een package.json file, .env of een gitignore. Ook hebben we hier het concept van template engine's behandeld zoals EJS en Handlebars en hoe je dit in combinatie met Express kan gebruiken. Hier wist ook eigenlijk ook niks van af maar al snel werd duidelijk waarvoor men dit in de praktijk gebruikt. Het lastigste van Back-end vondt ik toch wel het werken met de database. Ik had nog nooit met MongoDB (of een andere) database gewerkt, en hier kwam ook nog eens Mongoose bij kijken wat ik toch erg lastig vondt.
+Tijdens de lessen van Back-end hebben we NPM behandeld. Ik had er voor Block-tech wel eens van gehoord maar nooit gebruikt. Nu weet ik dat het heel handig kan zijn om gemakkelijk dingen te installeren voor je project zoals bijvoorbeeld SASS/SCSS. 
+
+We hebben ook behandeld hoe je een bestand moet opdelen en uit welke files het bestaat, denk hierbij aan een package.json file, .env of een gitignore. Ook hebben we hier het concept van template engine's behandeld zoals EJS en Handlebars en hoe je dit in combinatie met Express kan gebruiken. Hier wist ook eigenlijk ook niks van af maar al snel werd duidelijk waarvoor men dit in de praktijk gebruikt. 
+
+Het lastigste van Back-end vondt ik toch wel het werken met de database. Ik had nog nooit met MongoDB (of een andere) database gewerkt, en hier kwam ook nog eens Mongoose bij kijken wat ik toch erg lastig vondt.
 
 
