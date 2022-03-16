@@ -1,0 +1,6 @@
+# :bookmark: Bronnenlijst
+* https://mongoosejs.com/docs/guide.html
+* https://stackoverflow.com/questions/17818395/how-to-use-partials-in-express-js-layout
+* https://medium.com/gojekengineering/eslint-prettier-for-a-consistent-react-codebase-eaa673debb1d
+* https://www.mongodb.com/
+* https://dev.to/arnavkr/using-darklight-mode-specific-images-in-github-markdown-3iln
