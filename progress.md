@@ -16,4 +16,8 @@ We hebben ook behandeld hoe je een bestand moet opdelen en uit welke files het b
 
 Het lastigste van Back-end vondt ik toch wel het werken met de database. Ik had nog nooit met MongoDB (of een andere) database gewerkt, en hier kwam ook nog eens Mongoose bij kijken wat ik toch erg lastig vondt.
 
+## Front-end
+
+Tijdens de lessen van Front-end hebben we gekeken naar client-side Javascript. Ik vond persoonlijk dit het leukste gedeelte omdat ik graag bezig ben met het schrijven van de Front-end van websites of applicaties. Hier zijn we wat dieper ingegaan op Javascript zoals wat voor waarden er zijn, hoe je dit kan intergreren met Progressive Enhancement etc.
+
 
