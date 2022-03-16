@@ -1,4 +1,4 @@
-# :bookmark: Bronnenlijst
+# Bronnenlijst :open_book:
 * https://mongoosejs.com/docs/guide.html
 * https://stackoverflow.com/questions/17818395/how-to-use-partials-in-express-js-layout
 * https://medium.com/gojekengineering/eslint-prettier-for-a-consistent-react-codebase-eaa673debb1d
