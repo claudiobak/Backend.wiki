@@ -1,3 +1,5 @@
+# Resources
+Tijdens dit project heb ik gebruik gemaakt van verschillende bronnen. Deze zijn in de lijst hieronder terug te vinden.
 # Bronnenlijst :open_book:
 * https://mongoosejs.com/docs/guide.html
 * https://stackoverflow.com/questions/17818395/how-to-use-partials-in-express-js-layout
