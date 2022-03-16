@@ -21,6 +21,5 @@
 * [Component](https://github.com/claudiobak/backend/wiki/component)
 
 ## Meta 
-* [Feedback](https://github.com/claudiobak/backend/wiki/feedback)
 * [Progress](https://github.com/claudiobak/backend//wiki/progress)
 * [Resources](https://github.com/claudiobak/backend/wiki/resources)
