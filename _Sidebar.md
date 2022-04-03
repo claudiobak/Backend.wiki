@@ -19,6 +19,8 @@
 ## Client-side
 * [JavaScript concepts & Progressive enhancement](https://github.com/claudiobak/backend/wiki/javascript)
 * [Component](https://github.com/claudiobak/backend/wiki/component)
+* [API](https://github.com/claudiobak/backend/wiki/api)
+
 
 ## Meta 
 * [Progress](https://github.com/claudiobak/backend//wiki/progress)
