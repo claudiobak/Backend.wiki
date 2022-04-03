@@ -6,3 +6,4 @@ Tijdens dit project heb ik gebruik gemaakt van verschillende bronnen. Deze zijn 
 * https://medium.com/gojekengineering/eslint-prettier-for-a-consistent-react-codebase-eaa673debb1d
 * https://www.mongodb.com/
 * https://dev.to/arnavkr/using-darklight-mode-specific-images-in-github-markdown-3iln
+* https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
