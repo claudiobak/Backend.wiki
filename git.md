@@ -30,12 +30,13 @@ Er zijn veel verschillende manieren om je git messages in te delen. In een artik
 
 ## Mijn aanpak
 De manier waarop ik mijn commit messages schrijf is als volgt:
-* **added**
-* **changed**
-* **fixed**
-* **removed**
-* **updated**
+* **added** Wanneer ik iets nieuws heb toegevoegd.
+* **changed** Wanneer ik iets heb aangepast.
+* **fixed** Als ik iets wat ik al had werkend heb gemaakt.
+* **removed** Als ik iets verwijderd heb.
+* **updated** Deze ligt eigenlijk in het verlengde van changed en fixed, en gebruik ik als ik de code op een betere/semantischere manier heb herschreven.
 
+Ook schrijf ik mijn commit messages allemaal in de verleden tijd, dit vind ik prettiger voor als ik het terug lees.
 
 
 
