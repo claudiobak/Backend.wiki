@@ -6,7 +6,7 @@ Ik heb voor dit project ook Sass geïnstalleerd. Het installeren van Sass verlie
 
 Het gebruik van Sass was eerst wel even wennen omdat ik dit nog niet eerder had gebruikt, echter vind ik het veel prettiger werken dan normale CSS. Veel principes zijn tegenwoordig wel al in normale CSS geïntergreerd zoals het gebruik van Costum-properties. Maar de voornaamste reden dat ik Sass/Scss fijner vindt dan normale CSS is het feit dat je kan nesten en files kan importeren. Dit maakt het naar mijn mening veel georganiseerder dan als je dit niet zou doen. Ik heb namelijk gebruik gemaakt van een main file waarin ik alle losse files in importeer. Ik heb voor elke pagina binnen de app een losse Sass file aangemaakt. Op die manier hoef ik veel minder te zoeken als ik dingen wil aanpassen binnen de CSS. Ook vindt ik het nesten heel fijn werken want zo blijf ik niet oneindig pseudo-selectors schrijven maar kan ik dingen gewoon nesten in de parent.
 
-### Onderzoek Buildtools zoals Preprocessors
+# Onderzoek Buildtools zoals Preprocessors
 
 ## Wat zijn CSS preproccers?
 
