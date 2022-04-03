@@ -20,13 +20,23 @@ En als laatste type je:
 git push
 ```
 
-### Git commit messages
+## Git commit messages
 Er zijn veel verschillende manieren om je git messages in te delen. In een artikel die ik vond op freecodecamp.org (freecodecamp.org, 2022) beschreven ze 5 stappen om betere commit messages te schrijven:
 1. Capitalization and punctuation: Schrijf het eerste woord van je commit message met een hoofdletter en gebruik geen punten.
 2. Mood: Type je commit messages in de imperative mood/gebiende wijs, hiermee geeft het de toon dat je een bevel geeft.
 3. Type of commit: Specificeer het type commit wat je doet. Bijv. Bugfix Update, Refactor etc.
 4. Length: De eerste regel moet idealiter niet langer zijn dan 50 tekens en de body mag niet langer zijn dan 72 characters.
 5. Content: Wees direct en elimineer filler woorden en zinnen.
+
+## Mijn aanpak
+De manier waarop ik mijn commit messages schrijf is als volgt:
+* **added**
+* **changed**
+* **fixed**
+* **removed**
+* **updated**
+
+
 
 
 
