@@ -20,4 +20,12 @@ Om te beginnen zet ik meestal het volgende bovenaan de stylesheet om alle margin
     padding: 0;
 }
 ```
+### CSS remedy
+Vaak gebruik ik comments om zo mijn code leesbaarder te maken voor andere mensen die mijn code willen lezen. Vaak deel ik mijn normale CSS op een gedeeltes die ik onderscheid met het volgende:
+```css
+/* *******************************************
+**************** MID SECTION 1 ***************
+******************************************* */
+```
+Tijdens dit blok heb ik dit echter weinig gedaan omdat ik SASS/SCSS heb gebruikt en hiermee mijn SCSS bestanden heb ingedeeld, wat het nog overzichtelijker heeft gemaakt dan wat ik hierboven heb beschreven.
 
