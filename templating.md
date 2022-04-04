@@ -34,11 +34,6 @@ Zoals ook in het plaatje hierboven te zien is, kan de manier waarop Handlebars w
 2. Deze functie is wordt dan uitgevoerd door een JSON object als een argument. Dit JSON object wordt gezien als context en bevat de values en de variabelen die gebruikt worden in de template.
 3. Wanneer dit wordt uitgevoerd, geeft de function de benodigde HTML terug nadat de variabelen van de template vervangen zijn door de overeenkomende variabelen.
 
-- Simpele syntax
-- Goede documentatie
-*plaatje van Handlebars
-
-
 ## EJS
 - Concept erachter is makkelijk te begrijpen
 - Costum template tags <% %>
