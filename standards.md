@@ -10,7 +10,7 @@ De grootste voordelen van coding standards zijn in het kort:
 * Je code is makkelijker te onderhouden.
 
 ## Mijn coding standards
-### CSS
+### CSS/SCSS/SASS
 Om te beginnen zet ik meestal het volgende bovenaan de stylesheet om alle margins en paddings etc. te resetten.
 ```css
 *,
@@ -70,4 +70,9 @@ closeButton.addEventListener('click', (event) => {
 	editForm.classList.remove('.editOpen')
 });
 ```
+### Beautify
+Zoals al eerder benoemd gebruik ik Beautify om mijn code te formatten. Hierdoor kan je gemakkelijk overzicht aan brengen in de code en blijft de leesbaarheid goed.
+
+### Duidelijke namen
+Ook vind ik het belangrijk om waardevolle/duidelijke namen aan classes, id's en variabalen te geven zodat er later geen verwarring ontstaat over waar de naam nou precies voor staat of waar het voor bedoeld is. Door hier op te letten maak je het veel makkelijker voor jezelf en ook tijdens het teamgedeelte voor je team.
 
