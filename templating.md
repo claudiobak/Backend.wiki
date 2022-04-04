@@ -23,6 +23,8 @@ Pug is een templating engine voor Node en de browser. Pug compiles de code naar 
 *plaatje van pug
 
 ## Handlebars
+![image](https://user-images.githubusercontent.com/83574823/161529195-e59e0510-3c7c-4128-bcfe-ad2e02f7a438.png)
+
 Handlebars is een logic-less templating engine die dynamisch de HTML pagina genereerd. Het is een extentie van Mustache en heeft een aantal additionele features. (Sitepoint.com, 2015)
 
 ![image](https://user-images.githubusercontent.com/83574823/161525201-1927bc28-38e2-4377-a530-7a278547b84d.png)
