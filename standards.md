@@ -1,19 +1,13 @@
 # Coding standards
 
-Om mijn code zo overzichtelijk mogelijk te houden, vond ik het belangrijk om een aantal Coding Standards aan te houden.
-Zo is het namelijk belangrijk om duidelijke namen te gebruiken, dan kan hier later geen verwarring over komen als iemand anders de code leest. Ook heb ik mijn code netjes geformat doormiddel van de extenties Prettier & Beautify.
-
-Ook heb ik overal in mijn code comments gezet. Dit doe ik zodat het nog duidelijk wordt voor andere mensen wat bepaalde stukken code doen.
-
-Het is voor een developer belangrijk dat de code aan een bepaalde standaard voldoet. Is dit niet het geval dan kan de code al heel gauw onoverzichtelijk raken waardoor je alleen maar jezelf in de weg zit. O
-
 Om ervoor te zorgen dat code die je schrijft overzichtelijk blijft is het belangrijk om een bepaalde coding standaard voor jezelf te bepalen. Deze guidelines zorgen ervoor dat je code leesbaar blijft.
 
 Elk bedrijf heeft tevens ook zijn eigen coding standards/preferences, waarbij het belangrijk is dat alle developers dezelfde code standards gebruiken zodat het samenwerken makkelijker maakt.
+
 De grootste voordelen van coding standards zijn in het kort:
-1. Je code is makkelijker te lezen.
-2. Je code is makkelijker te begrijpen.
-3. Je code is makkelijker te onderhouden.
+* Je code is makkelijker te lezen.
+* Je code is makkelijker te begrijpen.
+* Je code is makkelijker te onderhouden.
 
 ## Mijn coding standards
 ### CSS
