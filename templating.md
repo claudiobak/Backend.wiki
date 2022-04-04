@@ -19,6 +19,8 @@ Er zijn veel verschillende template engines beschikbaar voor Node.js. Elke templ
 6. Templates zijn toegankelijk via CDN (Content Delivery Network).
 
 ## PUG
+![image](https://user-images.githubusercontent.com/83574823/161530606-03b0adf3-dcf7-4349-9f33-8a7074cb036e.png)
+
 Pug is een templating engine voor Node en de browser. Pug compiles de code naar HTML en heeft een relatief simpele syntax. Dit is handig omdat je hierdoor productiever en beter leesbare code kan schrijven. Pug maakt het makkelijk om reusable HTML ye schrijven en data te renderen die uit een database of API komt.
 *plaatje van pug
 
