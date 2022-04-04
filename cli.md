@@ -6,14 +6,14 @@ Ik gebruik de terminal in VScode, dit vind ik persoonlijk fijner werken. Ook zit
 Ik gebruik de terminal in VScode eigenlijk voornamelijk om mijn code te pushen naar Github, maar ook bijvoorbeeld om een server te runnen of om Node-packages te installeren.
 
 Het pushen van code naar Github ziet eruit als volgt:
-````bash
+```bash
 git add . 
 git commit -m 'message'
 git push .
 ```
 
 Het starten van een server ziet eruit als volgt:
-````bash
+```bash
 npm start
 ```
 
@@ -22,12 +22,12 @@ npm run sass
 ```
 
 Het installeren van node packages doe je doormiddel van:
-````bash
+```bash
 npm init
 ```
 
 En dan bijvoorbeeld:
-````bash
+```bash
 npm install -g sass
 ```
 
