@@ -3,8 +3,9 @@
 Ik heb een aantal verschillende templating engines met elkaar vergeleken:
 
 Een templating engine helpt de developer om een HTML template te maken met minimale code. Ook kan het data in de HTML template toe voegen aan de clientside en produceert het de final HTML.
-
+<p align="center">
 ![image](https://user-images.githubusercontent.com/83574823/161520709-c3c5215f-9257-4016-8028-7e7253334b50.png)
+</p>
 
 In het plaatje hierboven is te zien dat de clientside browser de HTML template, JSON/XML data en de template engine library laad vanuit de server. Template engines produceren de HTML die te zien is op de client's browser. Sommige HTML templates processen data en genereren de final HTML page aan de server side.
 
