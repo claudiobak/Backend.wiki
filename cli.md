@@ -16,7 +16,8 @@ Het starten van een server ziet eruit als volgt:
 ````bash
 npm start
 ```
-````bash
+
+```bash
 npm run sass
 ```
 
@@ -24,6 +25,7 @@ Het installeren van node packages doe je doormiddel van:
 ````bash
 npm init
 ```
+
 En dan bijvoorbeeld:
 ````bash
 npm install -g sass
