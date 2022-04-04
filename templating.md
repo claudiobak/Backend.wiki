@@ -8,22 +8,15 @@ Een templating engine helpt de developer om een HTML template te maken met minim
 
 In het plaatje hierboven is te zien dat de clientside browser de HTML template, JSON/XML data en de template engine library laad vanuit de server. Template engines produceren de HTML die te zien is op de client's browser. Sommige HTML templates processen data en genereren de final HTML page aan de server side.
 
-Er zijn veel verschillende template engines beschikbaar voor Node.js. Elke template engine heeft zijn eigen syntax voor het schrijven van de HTML template en om hier data in te zetten.
+Er zijn veel verschillende template engines beschikbaar voor Node.js. Elke template engine heeft zijn eigen syntax voor het schrijven van de HTML template en om hier data in te zetten. (Tutorialsteacher.com, 2022)
 
 ### Waarom een template engine gebruiken?
 1. Verbeterd de productiviteit van een developer
 2. Verbeterd de leesbaarheid en onderhoudbaarheid van de code.
 3. Snellere performance.
-4.
-
-Advantages of Template engine in Node.js
-Improves developer's productivity.
-Improves readability and maintainability.
-Faster performance.
-Maximizes client side processing.
-Single template for multiple pages.
-Templates can be accessed from CDN (Content Delivery Network).
-
+4. Maximaliseert de client side processing
+5. Single template voor meerdere pagina's.
+6. Templates zijn toegankelijk via CDN (Content Delivery Network).
 
 ## PUG
 Pug is een templating engine voor Node en de browser. Pug compiles de code naar HTML en heeft een relatief simpele syntax. Dit is handig omdat je hierdoor productiever en beter leesbare code kan schrijven. Pug maakt het makkelijk om reusable HTML ye schrijven en data te renderen die uit een database of API komt.
