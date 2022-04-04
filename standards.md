@@ -43,6 +43,28 @@ $errorpage-bg: #2C3338;
 $bg-icons: #D5DCF0;
 ```
 
+Ook heb ik SASS/SCSS gebruikt om mijn code te nesten wat bijdraagt aan het sneller typen van mijn code. Dit ziet eruit als volgt:
+```sass
+section {
+  background-color: #000000;
+
+  article { 
+    padding: 2em;
+
+    div{
+      margin: 1em;
+
+      p{
+        font-family: 'Poppins', sans-serif;
+        color: #fff;
+        font-size: 1em;
+      }
+    }
+  }
+}
+```
+
+
 ### Comments
 Vaak gebruik ik comments om zo mijn code leesbaarder te maken voor andere mensen die mijn code willen lezen. Vaak deel ik mijn normale CSS op een gedeeltes die ik onderscheid met het volgende:
 ```css
