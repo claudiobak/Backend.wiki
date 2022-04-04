@@ -41,13 +41,12 @@ Zoals ook in het plaatje hierboven te zien is, kan de manier waarop Handlebars w
 
 EJS of Embedded Javascript Templating is een template engine die gebruikt wordt voor Node.js. Net als de andere template engines helpt het de developer een HTML template te creeëren aan de client side en produceerd het de final HTML. EJS is een simpele templating language die gebruikt wordt om HTML markup met plain Javascript te genereren. Het helpt ook Javascript te intergreren in de HTML pagina's. 
 
-- Concept erachter is makkelijk te begrijpen
-- Costum template tags <% %>
-- Smart error handling
-*plaatje van EJS
-
 ## Mijn keuze
-Ik heb uiteindelijk toch voor Handlebars gekozen. De docent raadde dit aan en de documentatie van Handlebars is ook redelijk goed. Ik ben hier niet te lang op blijven hangen omdat ik aan de slag wilde gaan met het bouwen van de app.
+Ik heb uiteindelijk toch voor Handlebars gekozen. De docent raadde dit aan en de documentatie van Handlebars is ook redelijk goed. Ik ben hier niet te lang op blijven hangen omdat ik aan de slag wilde gaan met het bouwen van de app. De reden dat ik voor Handlebars heb gekozen is omdat
+
+* Het houd de HTML pagina clean en onderscheid de logic-less templates van de business logic in de Javascript files, hiermee verbeterd het de structuur van je applicatie (en ook de maintainability an opschaalbaarheid).
+* Het simplificeerd de taak van het manually updaten van datat in de view.
+* Het wordt ook veel gebruikt in populaire frameworks en platforms zoals Ember.js, Meteor.js, Derby.js en Ghost (Sitepoint.com, 2022)
 
 ### Syntax
 Hierbij een korte introductie aan de syntax van Handlebars.
