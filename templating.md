@@ -23,6 +23,17 @@ Pug is een templating engine voor Node en de browser. Pug compiles de code naar 
 *plaatje van pug
 
 ## Handlebars
+Handlebars is een logic-less templating engine die dynamisch de HTML pagina genereerd. Het is een extentie van Mustache en heeft een aantal additionele features. 
+
+![image](https://user-images.githubusercontent.com/83574823/161525201-1927bc28-38e2-4377-a530-7a278547b84d.png)
+As shown in the above diagram, the way Handlebars works can be summarised as follows:
+
+Handlebars takes a template with the variables and compiles it into a function
+This function is then executed by passing a JSON object as an argument. This JSON object is known as context and it contains the values of the variables used in the template
+On its execution, the function returns the required HTML after replacing the variables of the template with their corresponding values
+
+
+Handlebars is a logic-less templating engine that dynamically generates your HTML page. It's an extension of Mustache with a few additional features.
 - Simpele syntax
 - Goede documentatie
 *plaatje van Handlebars
