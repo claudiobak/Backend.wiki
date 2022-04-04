@@ -20,6 +20,8 @@ En als laatste type je:
 git push
 ```
 
+![image](https://user-images.githubusercontent.com/83574823/161639397-6591df86-aae1-45d0-9131-a004ef49e684.png)
+
 ## Git commit messages onderzoek
 Er zijn veel verschillende manieren om je git messages in te delen. In een artikel die ik vond op freecodecamp.org (freecodecamp.org, 2022) beschreven ze 5 stappen om betere commit messages te schrijven:
 1. Capitalization and punctuation: Schrijf het eerste woord van je commit message met een hoofdletter en gebruik geen punten.
