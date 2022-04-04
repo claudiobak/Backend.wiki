@@ -30,6 +30,7 @@ En dan bijvoorbeeld:
 ```bash
 npm install -g sass
 ```
+![image](https://user-images.githubusercontent.com/83574823/161639940-2bc4293c-e38c-4380-8b98-cb20e3b662cf.png)
 
 
 
