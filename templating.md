@@ -36,6 +36,7 @@ Zoals ook in het plaatje hierboven te zien is, kan de manier waarop Handlebars w
 
 ## EJS
 ![image](https://user-images.githubusercontent.com/83574823/161529537-28e83a1b-ca13-4916-bd4f-72b2a042512b.png)
+
 EJS of Embedded Javascript Templating is een template engine die gebruikt wordt voor Node.js. Net als de andere template engines helpt het de developer een HTML template te creeëren aan de client side en produceerd het de final HTML. EJS is een simpele templating language die gebruikt wordt om HTML markup met plain Javascript te genereren. Het helpt ook Javascript te intergreren in de HTML pagina's. 
 
 - Concept erachter is makkelijk te begrijpen
