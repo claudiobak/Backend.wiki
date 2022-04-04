@@ -57,6 +57,25 @@ Je kan expressions gebruiken om data in te laden binnen de HTML dit doe je doorm
 My name is {{name}}
 ``` 
 
+#### Escaping 
+
+Handlebars kan de value van een expression escapen. Bijvoorbeeld het < teken wordt omgezet in &lt. Als je niet wilt dat Handlebars een value escaped, dan kan je de variabele omringen met de triple curly braces {{{variablename}}}. Dat schrijf je als volgt:
+
+HTML Escaping
+Handlebars can escape the value returned by the expression. For example the character < is converted into &lt. If you don’t want Handlebars to escape a value, you have to surround the variable using triple curly braces {{{variableName}}}. For example, when the following template:
+
+```html
+I am learning {{language}}. It is {{{adjective}}}.
+```
+En wordt gebruikt met de context variabele hieronder: 
+
+```javascript
+var context = {
+  "language" : "<h3>Handlebars</h3>",
+  "adjective": "<h3>awesome</h3>"
+}
+```
+
 ## Hoe installeer je een template engine?
 
 
