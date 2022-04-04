@@ -2,6 +2,15 @@
 
 Ik heb een aantal verschillende templating engines met elkaar vergeleken:
 
+Een templating engine helpt de developer om een HTML template te maken met minimale code. Ook kan het data in de HTML template toe voegen aan de clientside en produceert het de final HTML.
+
+![image](https://user-images.githubusercontent.com/83574823/161520709-c3c5215f-9257-4016-8028-7e7253334b50.png)
+
+In het plaatje hierboven is te zien dat de clientside browser de HTML template, JSON/XML data en de template engine library laad vanuit de server. Template engines produceren de HTML die te zien is op de client's browser. Sommige HTML templates processen data en genereren de final HTML page aan de server side.
+
+Er zijn veel verschillende template engines beschikbaar voor Node.js. Elke template engine heeft zijn eigen syntax voor het schrijven van de HTML template en om hier data in te zetten.
+
+
 ## PUG
 Pug is een templating engine voor Node en de browser. Pug compiles de code naar HTML en heeft een relatief simpele syntax. Dit is handig omdat je hierdoor productiever en beter leesbare code kan schrijven. Pug maakt het makkelijk om reusable HTML ye schrijven en data te renderen die uit een database of API komt.
 *plaatje van pug
