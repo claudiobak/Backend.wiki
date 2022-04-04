@@ -35,6 +35,8 @@ Zoals ook in het plaatje hierboven te zien is, kan de manier waarop Handlebars w
 3. Wanneer dit wordt uitgevoerd, geeft de function de benodigde HTML terug nadat de variabelen van de template vervangen zijn door de overeenkomende variabelen.
 
 ## EJS
+![image](https://user-images.githubusercontent.com/83574823/161529450-4fb359a6-d13d-48eb-90b5-07113765db0a.png)
+
 - Concept erachter is makkelijk te begrijpen
 - Costum template tags <% %>
 - Smart error handling
