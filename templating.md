@@ -50,6 +50,7 @@ EJS of Embedded Javascript Templating is een template engine die gebruikt wordt 
 Ik heb uiteindelijk toch voor Handlebars gekozen. De docent raadde dit aan en de documentatie van Handlebars is ook redelijk goed. Ik ben hier niet te lang op blijven hangen omdat ik aan de slag wilde gaan met het bouwen van de app.
 
 ### Syntax
+Hierbij een korte introductie aan de syntax van Handlebars.
 
 #### Expressions
 Je kan expressions gebruiken om data in te laden binnen de HTML dit doe je doormiddel van de double curly braces {{}} en schrijf je als volgt:
@@ -60,9 +61,6 @@ My name is {{name}}
 #### Escaping 
 
 Handlebars kan de value van een expression escapen. Bijvoorbeeld het < teken wordt omgezet in &lt. Als je niet wilt dat Handlebars een value escaped, dan kan je de variabele omringen met de triple curly braces {{{variablename}}}. Dat schrijf je als volgt:
-
-HTML Escaping
-Handlebars can escape the value returned by the expression. For example the character < is converted into &lt. If you don’t want Handlebars to escape a value, you have to surround the variable using triple curly braces {{{variableName}}}. For example, when the following template:
 
 ```html
 I am learning {{language}}. It is {{{adjective}}}.
@@ -76,6 +74,27 @@ var context = {
 }
 ```
 
-## Hoe installeer je een template engine?
+#### Comments
+Ook kun je in Handlebars comments schrijven. De sytnax voor Handlebars comments is {{!TypeYourCommentHere}}. Echter elke comment met }} erin of een andere symbol met een speciale waarde in Handlebars moet als volgt worden geschreven: {{!--TypeYourCommentHere--}}. Handlebars comments zijn niet zichtbaar in de HTML. Als je ze wel zichtbaar wilt maken kun je <!--comments--> hiervoor gebruiken.
+
+Als we de volgende concepten samenvoegen krijgen we de volgende code:
+```html
+<!-- I am learning {{language}} -->
+I am learning {{language}}. It is {{!--adjective--}}
+```
+Als we dan de vorige template variable genaamd context gebruiken:
+```javascript
+var context = {
+  "language" : "Handlebars",
+  "adjective": "awesome"
+}
+```
+
+Zal de HTML output het volgende zijn:
+```html
+<!-- I am learning Handlebars -->
+I am learning Handlebars. It is
+```
+
 
 
