@@ -44,7 +44,7 @@ $bg-icons: #D5DCF0;
 ```
 
 Ook heb ik SASS/SCSS gebruikt om mijn code te nesten wat bijdraagt aan het sneller typen van mijn code. Dit ziet eruit als volgt:
-```sass
+```scss
 section {
   background-color: #000000;
 
