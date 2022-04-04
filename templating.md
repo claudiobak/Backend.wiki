@@ -51,6 +51,11 @@ Ik heb uiteindelijk toch voor Handlebars gekozen. De docent raadde dit aan en de
 
 ### Syntax
 
+#### Expressions
+Je kan expressions gebruiken om data in te laden binnen de HTML dit doe je doormiddel van de double curly braces {{}} en schrijf je als volgt:
+```html
+My name is {{name}}
+``` 
 
 ## Hoe installeer je een template engine?
 
