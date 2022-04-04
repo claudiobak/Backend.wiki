@@ -92,8 +92,8 @@ closeButton.addEventListener('click', (event) => {
 	editForm.classList.remove('.editOpen')
 });
 ```
-### Prettier & Beautify
-Zoals al eerder benoemd gebruik ik Prettier en Beautify  om mijn code te formatten. Hierdoor kan je gemakkelijk overzicht aan brengen in de code en blijft de leesbaarheid goed.
+### Prettier
+Ook gebruik ik Prettier om mijn code te formatten. Hierdoor kan je gemakkelijk overzicht aan brengen in de code en blijft de leesbaarheid goed.
 
 ### Duidelijke namen
 Ook vind ik het belangrijk om waardevolle/duidelijke namen aan classes, id's en variabalen te geven zodat er later geen verwarring ontstaat over waar de naam nou precies voor staat of waar het voor bedoeld is. Door hier op te letten maak je het veel makkelijker voor jezelf en ook tijdens het teamgedeelte voor je team.
