@@ -11,10 +11,10 @@ In het plaatje hierboven is te zien dat de clientside browser de HTML template, 
 Er zijn veel verschillende template engines beschikbaar voor Node.js. Elke template engine heeft zijn eigen syntax voor het schrijven van de HTML template en om hier data in te zetten. (Tutorialsteacher.com, 2022)
 
 ### Waarom een template engine gebruiken?
-1. Verbeterd de productiviteit van een developer
+1. Verbeterd de productiviteit van een developer.
 2. Verbeterd de leesbaarheid en onderhoudbaarheid van de code.
 3. Snellere performance.
-4. Maximaliseert de client side processing
+4. Maximaliseert de client side processing.
 5. Single template voor meerdere pagina's.
 6. Templates zijn toegankelijk via CDN (Content Delivery Network).
 
