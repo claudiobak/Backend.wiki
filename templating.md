@@ -49,6 +49,9 @@ EJS of Embedded Javascript Templating is een template engine die gebruikt wordt 
 ## Mijn keuze
 Ik heb uiteindelijk toch voor Handlebars gekozen. De docent raadde dit aan en de documentatie van Handlebars is ook redelijk goed. Ik ben hier niet te lang op blijven hangen omdat ik aan de slag wilde gaan met het bouwen van de app.
 
+### Syntax
+
+
 ## Hoe installeer je een template engine?
 
 
