@@ -8,3 +8,4 @@ Tijdens dit project heb ik gebruik gemaakt van verschillende bronnen. Deze zijn 
 * https://dev.to/arnavkr/using-darklight-mode-specific-images-in-github-markdown-3iln
 * https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
 * https://www.tutorialsteacher.com/nodejs/template-engines-for-nodejs#:~:text=Engines%20for%20Node.-,js,and%20produce%20the%20final%20HTML.
+* https://www.sitepoint.com/a-beginners-guide-to-handlebars/
