@@ -28,7 +28,7 @@ PostCSS is een van grootste alternatieven van SASS, LESS en Stylus. Het grootste
 
 ## SASS/SCSS 
 
-Wij hebben er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden dat we SASS/SCSS gebruiken i.p.v. andere preprocessors is dat SASS/SCSS veruit de meest populaire preprocessors is. Ook wordt de github page van SASS/SCSS regelmatig geupdate, waaruit we kunnen concluderen dat SASS/SCSS het langste gesupport blijft worden.
+Ik heb er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden dat ik SASS/SCSS ga gebruiken i.p.v. andere preprocessors is dat SASS/SCSS veruit de meest populaire preprocessors is. Ook wordt de github page van SASS/SCSS regelmatig geupdate, waaruit we kunnen concluderen dat SASS/SCSS het langste gesupport blijft worden.
 
 ## Syntax & main features
 ### Nesting:
