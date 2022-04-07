@@ -2,8 +2,12 @@
 
 Voor de deployment van de app moest ik een hostingprovider vinden die Node.js zou ondersteunen. Ik kwam uit op de volgende:
 
-* Digital ocean 
-* Azure
+* Heroku: Heroku is een hosting solution waar je gratis een project kan hosten, en is voornamelijk gericht op kleinere projecten. Daarnaast is het erg beginnersvriendelijk. Zo kan je bijvoorbeeld instellen dat elke keer dat je code naar je Github repo wordt gepusht, de app automatisch opnieuw gedeployed wordt.
+
+![image](https://user-images.githubusercontent.com/83574823/162261874-01253db0-cd0b-4cab-892d-cba43107d47e.png)
+
+
+Heroku allows developers to quickly and almost painlessly deploy an application on a web server. It also provides a lot of plugins that you can integrate into your application.
 * AWS: AWS is een populaire keuze als hosting solution. Ze maken gebruik van een pay-as-you-go model. Dit kan erg handig zijn voor sommige bedrijven, echter voor Project-tech lijkt het mij verstandiger als ik een hosting solution kies waar ik niet voor hoef te betalen. 
 
 ![image](https://user-images.githubusercontent.com/83574823/162260979-c9157508-baba-4e40-94ee-d76e790b0948.png)
