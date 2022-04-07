@@ -6,6 +6,16 @@ Tegenwoordig zijn linters dan ook essentieel geworden voor developers om gemakke
 
 Ik heb een aantal populaire linters opgezocht en met elkaar vergeleken. Zo heb je bijvoorbeeld:
 
+## JSHint
+JSHint helpt net zoals de andere linters, de developers met het detecteren van potentiële bugs in de Javascript code. JSHint scant de source code en reporteerd vervolgens alle fouten in de code, errors en potentiële bugs.
+
+![image](https://user-images.githubusercontent.com/83574823/162266898-45c83b89-b2eb-4b7f-8529-ca6ef75792c3.png)
+
+
+## ESLint
+
+## CSS Lint
+
 * **JS hint:**
 > Waarmee je alle linting options zelf kan costumizen. Ook support het Js libraries zoals Node.js Mocha en jQuery.
 
