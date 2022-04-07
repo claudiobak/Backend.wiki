@@ -9,3 +9,4 @@ Tijdens dit project heb ik gebruik gemaakt van verschillende bronnen. Deze zijn 
 * https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
 * https://www.tutorialsteacher.com/nodejs/template-engines-for-nodejs#:~:text=Engines%20for%20Node.-,js,and%20produce%20the%20final%20HTML.
 * https://www.sitepoint.com/a-beginners-guide-to-handlebars/
+* https://www.testim.io/blog/eslint-vs-jshint/#:~:text=ESLint%20actually%20supports%20JSX%20syntax,at%20all%20upon%20initial%20setup.
