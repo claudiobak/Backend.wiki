@@ -19,6 +19,11 @@ ESLint is een linter die speciaal gecreeërd is met de focus op het zelf instell
 
 ## CSS Lint
 
+CSS Lint is a tool to help point out problems with your CSS code. It does basic syntax checking as well as applying a set of rules to the code that look for problematic patterns or signs of inefficiency. The rules are all pluggable, so you can easily write your own or omit ones you don't want.
+
+![image](https://user-images.githubusercontent.com/83574823/162278035-e0684b4b-7e8c-4134-a8bf-4cd9d1690696.png)
+
+
 * **JS hint:**
 > Waarmee je alle linting options zelf kan costumizen. Ook support het Js libraries zoals Node.js Mocha en jQuery.
 
