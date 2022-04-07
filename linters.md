@@ -21,8 +21,8 @@ CSS Lint is een linter die speciaal gericht is op CSS code. Deze linter voert ba
 
 ![image](https://user-images.githubusercontent.com/83574823/162278035-e0684b4b-7e8c-4134-a8bf-4cd9d1690696.png)
 
-
-Ik heb uiteindelijk voor ESLint gekozen. Dit komt omdat ik de manier waarop de errors weergegeven worden erg prettig vindt en je het makkelijk kan intergreren met mijn code editor.
+## Mijn keuze
+Ik heb uiteindelijk voor ESLint gekozen. Dit komt omdat ESLint 'out of the box' uitgebreider is dan JSHint. En het lijkt mij het verstandigst om voor de optie te gaan die het meest veelzijdig is. Daar naast heb ik ervoor gekozen om geen CSSLint te gebruiken omdat ik uberhaupt al automatisch mijn eigen specifieke rule-set hanteer met het schrijven van CSS. Het lijkt mij daarom overbodig om dan alsnog een CSS Linter te gebruiken.
 
 # Formatters
 
