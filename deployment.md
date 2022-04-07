@@ -18,7 +18,7 @@ Google Cloud heeft over het algemeen redelijk goede reviews, echter het is een v
 ![image](https://user-images.githubusercontent.com/83574823/162260483-cbd5eafb-00ee-40b3-b170-953db5761395.png)
 
 ## Mijn keuze
-Ik heb uiteindelijk gekozen voor Heroku. Ik heb gekozen voor Heroku omdat in tegenstelling tot Digital Ocean de deployment redelijk makkelijk is. Bij Digital Ocean moet je veel meer dingen zelf doen en aangezien ik hier nog niet zo heel veel verstand van heb leek het mij het verstandigst om voor de iets simpelere hostingprovider te kiezen. Ook vond ik de documentatie beter voor Heroku wat voor mij nog een reden was om hiervoor te kiezen in plaats van voor Digital Ocean of Platform.sh.
+Ik heb uiteindelijk gekozen voor Heroku. Het hosten van mijn project met Heroku is gratis en Heroku ondersteund Node.JS. Ook is Heroku beginners vriendelijk en is het lanceren van mijn app via Heroku niet al te ingewikkeld. Wat ik zelf erg prettig vind is dat je kan instellen dat elke keer als ik mijn code push naar Github, Heroku mijn app automatisch opnieuw deployed met de nieuwe code. Ook is er veel documentatie over Heroku terug te vinden dus mocht ik ergens op vastlopen kan ik dit makkelijk oplossen door hier op te Googlen.
 
 Link naar deployed app: https://blok-tech-matchingapp.herokuapp.com/
 
