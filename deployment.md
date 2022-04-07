@@ -1,9 +1,6 @@
 # Deployment
 
 Voor de deployment van de app moest ik een hostingprovider vinden die Node.js zou ondersteunen. Ik kwam uit op de volgende:
-1. Heroku
-2. Digital Ocean
-3. Platform.sh
 
 * Digital ocean 
 * Azure
