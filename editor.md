@@ -9,6 +9,7 @@ Ik ben erg kieskeurig als het aankomt op het gebruiken van een theme voor mijn t
 ### Formatters
 
 Daarnaast heb ik ook de extentie genaamd "Prettier" geïnstalleerd. Hiermee kan ik namelijk gemakkelijk mijn code formatten wat ik persoonlijk ook erg fijn vindt. Hiervoor maakte ik gebruik van Beautify om mijn code te formatten maar met Prettier is het ook mogelijk om andere code dan alleen html te formatten. Onder het kopje genaamd "Linters & Formatters" ga ik hier nog iets dieper op in.
+
 ![image](https://user-images.githubusercontent.com/83574823/161644068-fda84662-ddec-44d6-9839-ab55aac30dba.png)
 
 
