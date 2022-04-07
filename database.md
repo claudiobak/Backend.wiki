@@ -6,6 +6,8 @@ Voor de structuur in mijn database heb ik Mongoose gebruikt. Dit vond ik redelij
 
 ![mongodb illustration](https://github.com/claudiobak/Backend/blob/main/images/mongodbimg.png)
 
+## Mongoose
+
 Voor de structuur in mijn database heb ik Mongoose gebruikt. Het voordeel van het gebruiken van Mongoose is dat je gemakkelijk een schema aan kan maken die je vervolgens gaat gebruiken voor je applicatie. Een ander groot voordeel is dat het built in data validation heeft. Als ik dit zelf zou willen maken kost dit een stuk meer tijd. Ik heb mijn schema op de volgende manier ingedeeld:
 
 ```javascript
