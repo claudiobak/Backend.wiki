@@ -1,6 +1,5 @@
 # Linters
-Lint of een linter, is een static code analysis tool die gebruikt wordt om fouten, errors, bugs of stylistische errors in je code zichtbaar te maken. De term komt origineel van een Unix Utility die C language source code inspecteerde. (Wikipedia, 2022)
-
+Lint of een linter, is een static code analysis tool die gebruikt wordt om fouten, errors, bugs of stylistische errors in je code zichtbaar te maken. De term komt origineel van een Unix Utility die C language source code inspecteerde (Wikipedia, 2022).
 Tegenwoordig zijn linters dan ook essentieel geworden voor developers om gemakkelijk het aantal errors in je code te verminderen en de algehele kwaliteit van je code te verbeteren doordat je sneller code errors kan vinden en oplossen.
 
 
