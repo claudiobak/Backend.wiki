@@ -17,10 +17,6 @@ ESLint is een linter die speciaal gecreeërd is met de focus op het zelf instell
 
 ![image](https://user-images.githubusercontent.com/83574823/162275572-1cd9201a-5ca5-4f62-8602-17bddf8294dc.png)
 
-
-ESLint actually supports JSX syntax right out of the box. You don't need to set anything additional up; it'll parse and provide linting for your JSX files just the same as your normal JS files. JSHint doesn't have this functionality. It doesn't support JSX files at all upon initial setup.
-The primary reason ESLint was created was to allow developers to create their own linting rules. ESLint is designed to have all rules completely pluggable. The default rules are written just like any plugin rules would be. They can all follow the same pattern, both for the rules themselves as well as tests.
-
 ## CSS Lint
 
 * **JS hint:**
