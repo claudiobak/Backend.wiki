@@ -1,6 +1,6 @@
 # Deployment
 
-Voor de deployment van de app moest ik een hostingprovider vinden die Node.js zou ondersteunen. Ik kwam uit op de volgende:
+Om de app te kunnen lanceren en op het internet te zetten heb ik een hosting-provider nodig. Ik heb zelf mijn portfolio website gehost bij one.com, echter voor deze app moesten we opzoek naar een hosting-provider die ook Node.JS ondersteund. Ik heb er een aantal onderzocht:
 
 ## Heroku
 Heroku is een hosting solution waar je gratis een project kan hosten, en is voornamelijk gericht op kleinere projecten. Daarnaast is het erg beginnersvriendelijk. Zo kan je bijvoorbeeld instellen dat elke keer dat je code naar je Github repo wordt gepusht, de app automatisch opnieuw gedeployed wordt.
