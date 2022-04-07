@@ -1,6 +1,7 @@
 # Database
-
+MongoDB is een opensource document-georiënteerde database en is geschreven in C++. Er is geen schema, de documenten worden in de vorm van BSON opgeslagen en de structuur van deze documenten is flexibel. (Wikipedia, 2021)
 Voor de database gebruiken we MongoDB. Ik heb voor MongoDB een account aangemaakt en heb een server toegevoegd. Deze moest ik vervolgens met een key in mijn project files zetten zodat ik een connectie kon maken met de database. Dit was even uitvogelen hoe dit nou precies werkte maar uiteindelijk is het gelukt. 
+
 
 ![mongodb illustration](https://github.com/claudiobak/Backend/blob/main/images/mongodbimg.png)
 
