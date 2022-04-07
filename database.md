@@ -38,4 +38,6 @@ const User = mongoose.model('User', UserSchema)
 module.exports = User
 ```
 
-The benefit of using Mongoose is that we have a schema to work against in our application code and an explicit relationship between our MongoDB documents and the Mongoose models within our applicatio
+![image](https://user-images.githubusercontent.com/83574823/162287788-631532a3-3ece-4cca-aa89-75000356ea9f.png)
+
+
