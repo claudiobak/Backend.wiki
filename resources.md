@@ -10,3 +10,4 @@ Tijdens dit project heb ik gebruik gemaakt van verschillende bronnen. Deze zijn 
 * https://www.tutorialsteacher.com/nodejs/template-engines-for-nodejs#:~:text=Engines%20for%20Node.-,js,and%20produce%20the%20final%20HTML.
 * https://www.sitepoint.com/a-beginners-guide-to-handlebars/
 * https://www.testim.io/blog/eslint-vs-jshint/#:~:text=ESLint%20actually%20supports%20JSX%20syntax,at%20all%20upon%20initial%20setup.
+* https://stackshare.io/stackups/js-beautifier-vs-prettier#:~:text=JS%20Beautifier%20and%20Prettier%20are%20both%20open%20source%20tools.,and%201.1K%20GitHub%20forks.
