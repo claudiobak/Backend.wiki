@@ -26,7 +26,8 @@ Ik heb uiteindelijk voor ESLint gekozen. Dit komt omdat ESLint 'out of the box' 
 
 # Formatters
 
-Als formatter maakte ik voor dit ik aan dit project begon het meest gebruik van Beautify maar voor dit project heb ik ook Prettier geïnstalleerd. Met Prettier kun je namelijk ook andere talen formatten naast HTML en CSS, zoals Javascript en SCSS, en dat leek mij voor dit project een stuk efficiënter. Daarnaast heb ik ook gekeken naar welke van de twee voor het laatst geupdate is. Voor Prettier was de laatste update 3 maanden geleden, en voor Beautify was de laatste update 5 jaar geleden. Het leek mij daarom een verstandig idee om de formatter te kiezen die nogsteeds ondersteund/geupdate wordt, en daarom heb ik ervoor gekozen om Prettier te gebruiken.
+Als formatter maakte ik voor dit ik aan dit project begon het meest gebruik van Beautify maar voor dit project heb ik ook Prettier geïnstalleerd. Met Prettier kun je namelijk ook andere talen formatten naast HTML en CSS, zoals Javascript en SCSS, en dat leek mij voor dit project een stuk efficiënter. Daarnaast heb ik ook gekeken naar welke van de twee voor het laatst geupdate is. Voor Prettier was de laatste update 5 dagen geleden, en voor Beautify was de laatste update 9 dagen geleden. Beide worden dus nog regelmatig geupdate en daarom ben ik gaan kijken welke het meest populair is. Prettier heeft 42.3k stars en 3.3k forks op hun Github pagina, terwijl Beautify 7.7k stars en 1.3k forks op hun Github pagina. Daarom heb ik er toch voor gekozen om Prettier te gebruiken omdat deze veruit het populairst is.
+
 
 ![image of Prettier and ESLint logo](https://github.com/claudiobak/Backend/blob/main/images/eslintandprettier.png)
 
