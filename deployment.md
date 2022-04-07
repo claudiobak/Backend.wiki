@@ -8,9 +8,11 @@ Voor de deployment van de app moest ik een hostingprovider vinden die Node.js zo
 * Digital ocean 
 * Azure
 * AWS: AWS is een populaire keuze als hosting solution. Ze maken gebruik van een pay-as-you-go model. Dit kan erg handig zijn voor sommige bedrijven, echter voor Project-tech lijkt het mij verstandiger als ik een hosting solution kies waar ik niet voor hoef te betalen. 
+
 ![image](https://user-images.githubusercontent.com/83574823/162260979-c9157508-baba-4e40-94ee-d76e790b0948.png)
 
 * Google Cloud: Google cloud heeft over het algemeen redelijk goede reviews, echter het is een van de duurste hosting solutions die er beschikbaar is en daarom lijkt het mij niet verstandig om deze te kiezen aangezien ik het ook gratis op bijvoorbeeld Heroku kan hosten.
+
 ![image](https://user-images.githubusercontent.com/83574823/162260483-cbd5eafb-00ee-40b3-b170-953db5761395.png)
 
 
