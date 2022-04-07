@@ -22,15 +22,6 @@ CSS Lint is een linter die speciaal gericht is op CSS code. Deze linter voert ba
 ![image](https://user-images.githubusercontent.com/83574823/162278035-e0684b4b-7e8c-4134-a8bf-4cd9d1690696.png)
 
 
-* **JS hint:**
-> Waarmee je alle linting options zelf kan costumizen. Ook support het Js libraries zoals Node.js Mocha en jQuery.
-
-* **ESLint:**
-> Hiermee kan je zelf je linting options costumizen, en je kan ze vervolgens ook intergreren met code editors.
-
-* **CSS Lint:**
-> Hiermee kan je ook je opties costumizen, en CSS Lint laat je kiezen tussen watvoor type errors and warnings je wilt weergeven.
-
 Ik heb uiteindelijk voor ESLint gekozen. Dit komt omdat ik de manier waarop de errors weergegeven worden erg prettig vindt en je het makkelijk kan intergreren met mijn code editor.
 
 # Formatters
