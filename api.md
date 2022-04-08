@@ -83,3 +83,7 @@ if(document.querySelector('#api-section')) {
 	})
 }
 ```
+
+Vervolgens krijgt de gebruiker het volgende te zien:
+![image](https://user-images.githubusercontent.com/83574823/162507839-7cd4d1ab-a3af-4bc2-9c97-bb86a110c8e5.png)
+
