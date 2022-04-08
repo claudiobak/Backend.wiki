@@ -87,6 +87,7 @@ Wanneer een variabele wordt gedeclareerd in een block aan de hand van de nieuwe 
 ```
 
 ## Hoisting
-
+Hoisting is een mechanisme waarbij function/variabele declarations in de Javascript naar boven wordern verplaatst
+Hoisting is het proces waarbij de declaratie van variables en functions naar de bovenkant van de scope worden verplaatst voordat de code wordt uitgevoerd. Hoisting zorgt er voor dat functions veilig gebruikt kunnen worden in de code voordat deze zijn gedeclareerd.
 
 
