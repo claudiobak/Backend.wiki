@@ -1,5 +1,14 @@
 # API Opensheet
 
-## Onderzoek
+## Wat is een API
+API is een acroniem voor "Application Programming Interface". Dit is een software intermediary die er voor zorgt dat twee applicaties met elkaar kunnen communiceren. In andere woorden, een API is een messenger die een request kan afleveren bij de provider waarvan je de request aanvraagt, vervolgens levert het ook de response weer af.
+
+![image](https://user-images.githubusercontent.com/83574823/162503506-3fe128d0-a15b-4363-b2e4-a2eaa67bbde7.png)
+
+Een voorbeeld van een API is de Google Maps Platform API. Deze API zorgt ervoor dat developers Google Maps in hun website, webapp of mobile app kunnen embedden. Ook kan je de API gebruiken om data te verzamelen.
+
+![image](https://user-images.githubusercontent.com/83574823/162503437-adefdb95-f4c8-471e-bd87-2218b3a4fe9e.png)
+
+
 
 ## Mijn API
