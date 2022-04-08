@@ -59,4 +59,7 @@ function IOFunction(entries) {
 	}
 }
 ```
-
+## Scopes
+### Functional scopes
+### Global scope
+### Block scope
