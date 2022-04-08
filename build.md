@@ -60,7 +60,7 @@ section article div p {
 
 Dan schrijf je in SCSS:
 
-```css
+```scss
 section {
   background-color: #000000;
 
@@ -83,7 +83,7 @@ section {
 
 Of in SASS:
 
-```css
+```sass
 section 
   background-color: #000000
 
