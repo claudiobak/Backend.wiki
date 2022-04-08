@@ -18,4 +18,10 @@ Progressive enhancement is een design philosophy waarbij je er voor zorgt dat de
 
 ![image](https://user-images.githubusercontent.com/83574823/162411574-6c256422-c117-43fe-ba33-3a266514f71b.png)
 
+## Functions
+Een Javascript functie is een block met code die bedoeld is om een specifieke taak uit te voeren. Een functie wordt uitgevoerd zodra "iets" het aan roept, denk hierbij bijvoorbeeld aan een eventListener. Met de komst van ES6
+
+
+A JavaScript function is a block of code designed to perform a particular task. A JavaScript function is executed when "something" invokes it (calls it).
+
 
