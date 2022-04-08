@@ -86,3 +86,7 @@ Wanneer een variabele wordt gedeclareerd in een block aan de hand van de nieuwe 
 // x CAN be used here
 ```
 
+## Hoisting
+
+
+
