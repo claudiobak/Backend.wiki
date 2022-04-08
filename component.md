@@ -25,8 +25,75 @@ PostCSS is een van grootste alternatieven van SASS, LESS en Stylus. Het grootste
 
 Ik heb er voor gekozen om SASS/SCSS te gebruiken voor dit project. De reden dat ik SASS/SCSS ga gebruiken i.p.v. andere preprocessors is dat SASS/SCSS veruit de meest populaire preprocessors is. Ook wordt de github page van SASS/SCSS regelmatig geupdate in tegenstelling tot andere pre-processors, waaruit we kunnen concluderen dat SASS/SCSS nog steeds geupdate en ondersteund wordt. [SASS Github page](https://github.com/sass/sass)
 
-### Mijn keuze
+Om specifieker te zijn heb ik SCSS gekozen i.p.v SASS. Dit komt omdat ik het fijner vind om met brackets te werken aangezien dit de code voor mij een stuk overzichtelijker maakt in tegenstelling tot SASS, waarbij er geen brackets worden gebruikt.
 
+Dus stel je schrijft in regular CSS:
+
+```css
+section {
+  background-color: #000000;
+}
+
+section article {
+  padding: 1em;
+}
+
+section article div {
+  margin: 1em;
+}
+
+section article div p {
+  font-size: 1em;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+```
+
+
+Dan schrijf je in SCSS:
+
+```css
+section {
+  background-color: #000000;
+
+  article { 
+    padding: 2em;
+
+    div{
+      margin: 1em;
+
+      p{
+        font-family: 'Poppins', sans-serif;
+        color: #fff;
+        font-size: 1em;
+      }
+    }
+  }
+}
+```
+
+
+Of in SASS:
+
+```css
+section 
+  background-color: #000000
+
+  article 
+    padding: 2em
+
+    div
+      margin: 1em
+
+      p
+        font-family: 'Poppins', sans-serif
+        color: #fff
+        font-size: 1em
+      
+    
+  
+
+```
 
 
 ## API
