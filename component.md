@@ -99,11 +99,167 @@ section
 Progressive enhancement verbeterd de client-side ervaring. Het komt er op neer dat wanneer de Javascript uit wordt gezet, de website nogsteed werkt, en de users nog steeds een goede user experience ervaren. De manier waarop ik dit heb toegepast is als volgt:
 
 Ik heb doormiddel van CSS op mijn forms een empty state gezet waardoor als de gebruiker niks invult, de rand van de input lichtgrijs is en als de gebruiker wel succesvol iets heeft ingevuld, de rand van de input groen wordt.
+
 CSS:
-```css
+```scss
+
+#loginform {
+    margin: auto;
+    max-width: 40em;
+    display: grid;
+    padding: 0em 1em;
+    border: none;
+    font-family: $main-font;
+
+    fieldset:first-of-type{
+        display: grid;
+        border: none;
+        margin: auto;
+        width: 100%;
+        max-width: 28em;
+
+        label{
+            font-size: 1.5em;
+            color: $font-color;
+            font-weight: 600;
+            margin-top: .5em;
+
+            a{
+                text-decoration: none;
+                color: $input-border-color;
+                text-align: right;
+                font-size: 1em;
+                display: block;
+                margin-top: -0.5em;
+                font-weight: 500;
+
+                &:hover {
+                    color: $main-color;
+                }
+
+            }
+            
+        }
+        
+
+        input {
+            background-color: $input-bg-color;
+            border-radius: .5em;
+            padding: 1.5em 2em;
+            margin: 1em 0em 1em 0em;
+            font-family: $main-font;
+            max-width: 28em;
+            width: 100%;
+            font-size: 1em;
+            color: black;
+
+            &::placeholder{
+                color: $input-border-color;
+                opacity: 1; 
+                font-weight: 500;
+            }
+        }
+    }
+
+input:not(:placeholder-shown) {
+    border: .2em solid $validate-color;
+
+}
+
+input:placeholder-shown {
+    border: .2em solid $input-border-color;
+}
+
+    fieldset:last-of-type{
+        display: grid;
+        border: none;
+        text-align: center;
+        margin: auto;
+        width: 100%;
+        max-width: 28em;
+
+        button {
+            background-color: $main-color;
+            border-radius: .5em;
+            padding: 1em 2em;
+            margin: 2em 0em 1em 0em;
+            border: none;
+            font-family: $main-font;
+            max-width: 19em;
+            width: 100%;
+            font-size: 1.5em;
+            color: $white;
+            font-weight: 600;
+            transition: .25s ease;
+            cursor: pointer;
+
+
+            &:hover{
+                background-color: $btn-primary-hover;
+                transition: .25s ease;
+            }
+
+        }
+
+        label {
+            color: $font-color;
+
+            a{
+                color: $main-color;
+                
+            }
+        }
+
+        }
+}
+
+.loginpage #signupform fieldset:last-of-type div {
+    display: flex;
+    padding: 1em calc((100% - 15em) / 2);
+}
+
+.fouteInput {
+    display: block;
+
+    color: red;
+    font-size: 1em;
+    font-family: $main-font;
+}
+
+
+form label#error.errorLabel{
+    display: block;
+    color: red;
+    font-weight: 600;
+    font-size: 1.5em;
+    padding-top: 1em ;    
+    font-family: $main-font;
+    text-align: center;
+}
+
+
 ```
 HTML
 ```html
+<form action="/profile" method="post" id="loginform">
+
+            <fieldset>
+
+                <label for="name">Username</label>
+                <input type="text" id="name" name="username" placeholder="John Doe">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="password">
+                <label for="forgot"><a href="#">Forgot password?</a></label>
+            </fieldset>
+
+            {{!-- Label For Progressive Enhancement  --}}
+            <label id="error"></label>
+
+            <fieldset>
+            <button id="btn" type="submit">Login</button>
+            <label for="signuplink">Not a member? <a href="signup">Sign up now</a></label>
+            <fieldset>
+        </form>
 ```
 ### Empty state form:
 ![image](https://user-images.githubusercontent.com/83574823/162433340-e4a15e3e-b321-41ec-9c3e-d564a6a00027.png)
