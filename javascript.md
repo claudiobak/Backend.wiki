@@ -14,3 +14,8 @@ Ik heb ook Javascript gebruikt om een edit-popup in te laden als de gebruiker zi
 **Event:** Een event is een actie waar we naar kunnen luisteren doormiddel van Javascript. Hier een lijst met alle events waar je naar kunt luisteren: [MDN event reference list](https://developer.mozilla.org/en-US/docs/Web/Events)
 
 ## Progressive Enhancement
+Progressive enhancement is een design philosophy waarbij je er voor zorgt dat de baseline van essentiële content en functionaliteit toegankelijk is voor zoveel mogelijk gebruikers, terwijl je gelijkertijd de best mogelijke ervaring levert aan de gebruikers die de meest up-to-date technology/browsers gebruiken die alle benodigde code kunnen runnen.
+
+![image](https://user-images.githubusercontent.com/83574823/162411574-6c256422-c117-43fe-ba33-3a266514f71b.png)
+
+
