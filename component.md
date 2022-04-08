@@ -105,16 +105,16 @@ CSS:
 HTML
 ```html
 ```
-## Empty state form:
+### Empty state form:
 ![image](https://user-images.githubusercontent.com/83574823/162433340-e4a15e3e-b321-41ec-9c3e-d564a6a00027.png)
 
-## Filled out form:
+### Filled out form:
 ![image](https://user-images.githubusercontent.com/83574823/162433386-625c38a2-3262-41c6-9b63-61412caaf058.png)
 
-## Enhancement met Javascript:
+### Enhancement met Javascript:
 Vervolgens heb ik met Javascript toegevoegd, dat wanneer de gebruiker een veld leeg laat en op aanmelden of inloggen klikt, de user een melding krijgt met dat hij/zij alle velden moet invullen om succesvol in te loggen/registreren.
 
-## Error message:
+### Error message:
 ![image](https://user-images.githubusercontent.com/83574823/162433560-346b7d59-aa5c-4606-84f7-b9346f8f101f.png)
 
 
