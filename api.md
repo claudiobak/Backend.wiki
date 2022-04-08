@@ -18,3 +18,13 @@ De API die ik heb gebruikt in mijn app heet "Opensheet". Met deze API kan je gem
 De API geeft de gebruiker een Google Sheet terug als JSON data.
 
 Om dit te kunnen gebruiken moet de gebruiker eerst een Google Sheet aanmaken. En vervolgens de link sharing aanzetten zodat iedereen met de link de Google Sheet kan bekijken.
+
+De format voor deze API is als volgt:
+```
+https://opensheet.elk.sh/spreadsheet_id/sheet_name
+```
+
+In mijn geval is dit:
+```
+https://opensheet.elk.sh/1q7OH3nXXC9zpWChWU3uzynQ28DHxPJcZdUgdfOXxVl8/Blad1
+```
