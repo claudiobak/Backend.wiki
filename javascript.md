@@ -33,4 +33,30 @@ let add = (x, y) =>  x + y
 ```
 
 ## Web API's
+De DOM is een Web API. Het geeft de developer namelijk een interface die hij/zij kan gebruiken om interactie te creeëren. Op het gebruiken we Javascript om de DOM te manipuleren. Een voorbeeld hiervan is bijvoorbeeld de Intersection Observer.
+
+```js
+/* intersection observer */
+let theReveals = document.querySelectorAll('.reveal');
+
+let IOObserver;
+
+let IOOptions = {
+	threshold: .3
+};
+
+IOObserver = new IntersectionObserver(IOFunction, IOOptions);
+
+for (reveal of theReveals) {
+	IOObserver.observe(reveal);
+}
+
+function IOFunction(entries) {
+	for (entry of entries) {
+		if(entry.isIntersecting) {
+			entry.target.classList.add("active");
+		}
+	}
+}
+```
 
