@@ -45,7 +45,7 @@ EJS of Embedded Javascript Templating is een template engine die gebruikt wordt 
 Ik heb uiteindelijk toch voor Handlebars gekozen. De docent raadde dit aan en de documentatie van Handlebars is ook redelijk goed. Ik ben hier niet te lang op blijven hangen omdat ik aan de slag wilde gaan met het bouwen van de app. De reden dat ik voor Handlebars heb gekozen is omdat
 
 * Het houd de HTML pagina clean en onderscheid de logic-less templates van de business logic in de Javascript files, hiermee verbeterd het de structuur van je applicatie (en ook de maintainability an opschaalbaarheid).
-* Het simplificeerd de taak van het manually updaten van datat in de view.
+* Het simplificeerd de taak van het manually updaten van data in de view.
 * Het wordt ook veel gebruikt in populaire frameworks en platforms zoals Ember.js, Meteor.js, Derby.js en Ghost (Sitepoint.com, 2022)
 
 ### Syntax
