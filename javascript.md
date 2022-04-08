@@ -8,6 +8,6 @@ Ik heb ook Javascript gebruikt om een edit-popup in te laden als de gebruiker zi
 
 # Javascript Concepts
 
-**DOM:**(Document Object Model) is een representatie van elk element op een pagina in een boomstructuur. De browser gebruikt het DOM om elk element op een pagina te tonen. Het bevat zowel de elementen als de inhoud van een element.
+**DOM:** (Document Object Model) is een representatie van elk element op een pagina in een boomstructuur. De browser gebruikt het DOM om elk element op een pagina te tonen. Het bevat zowel de elementen als de inhoud van een element.
 
-**Event:** Een event is een actie waar we naar kunnen luisteren doormiddel van Javascript. Hier een lijst met alle events waar je naar kunt luisteren:[MDN event reference list](https://developer.mozilla.org/en-US/docs/Web/Events)
+**Event:** Een event is een actie waar we naar kunnen luisteren doormiddel van Javascript. Hier een lijst met alle events waar je naar kunt luisteren: [MDN event reference list](https://developer.mozilla.org/en-US/docs/Web/Events)
