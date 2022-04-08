@@ -61,5 +61,14 @@ function IOFunction(entries) {
 ```
 ## Scopes
 ### Functional scopes
+Wanneer in variabele gedeclareerd is in een functie, is deze alleen toegankelijk/beschikbaar binnen deze functie. Deze variabele worden ookwel "Local variables" genoemd.
+
 ### Global scope
+Variabelen die globaal zijn gedeclareerd, en dus buiten een functie, hebben een global scope. Global variabelen zijn overal toegankelijk in de Javascript. Ook is het zo dat Local variabelen meer prioriteit hebben dan global variabelen.
+
 ### Block scope
+Voor de introductie van ES6 (2015), had Javascript alleen de Global scope en de Function scope. Met de komst van ES6 werden er twee nieuwe keywords geïntroduceerd: let & const. Deze twee keywords voorzien de Block scope in Javascript.
+De const variabele wordt gebruikt om een variabele te declareren waarvan de waarde hetzelfde blijft, de let variabele wordt gebruikt om een variabele te declareren waarvan de waarde kan veranderen.
+
+Wanneer een variabele wordt gedeclareerd in een block aan de hand van de nieuwe keywords const & let, zijn deze niet meer beschikbaar buiten dat specifieke block.
+
