@@ -72,3 +72,17 @@ De const variabele wordt gebruikt om een variabele te declareren waarvan de waar
 
 Wanneer een variabele wordt gedeclareerd in een block aan de hand van de nieuwe keywords const & let, zijn deze niet meer beschikbaar buiten dat specifieke block.
 
+```js 
+{
+  let x = 2;
+}
+// x can NOT be used here
+```
+
+```js
+{
+  var x = 2;
+}
+// x CAN be used here
+```
+
