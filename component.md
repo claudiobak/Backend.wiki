@@ -296,7 +296,7 @@ signupForm.addEventListener("submit", (event) => {
 ### Error message:
 ![image](https://user-images.githubusercontent.com/83574823/162433560-346b7d59-aa5c-4606-84f7-b9346f8f101f.png)
 
-### Preventing submit
+### Preventing submit als user niet akkoord gaan met algemen voorwaarden
 
 Ook heb ik doormiddel van Javascript ervoor gezorgd dat de gebruiker alleen een account aan kan maken als hij/zij akkoord gaat met de algemene voorwaarden door dit aan te vinken tijdens het invullen van de register form:
 
